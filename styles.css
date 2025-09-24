@@ -1,0 +1,145 @@
+body {
+    margin: 0px 10% 0px 10%;
+}
+
+h4 {
+    color: rgba(0, 0, 0, 0.616);
+    font-size: 20px;
+}
+
+button {
+    background-color: rgb(72, 136, 233);
+    color: white;
+    border: 0;
+    border-radius: 5px;
+    padding: 5px;
+    margin-right: 10px;
+}
+
+li {
+  position: relative;
+}
+
+li > i {
+    color: rgba(0, 0, 0, 0.76);
+}
+
+p > i {
+    color: rgba(0, 0, 0, 0.76);
+}
+
+.header {
+    display:flex;
+    align-items: center;
+    padding: 0;
+    margin: 0px 0px 30px 0px;
+    background-color: rgba(179, 226, 245, 0.685);
+}
+
+.content {
+    display: flex;
+    margin-bottom: 50px;
+} 
+
+.footer {
+    display: flex;
+    background-color: rgba(179, 226, 245, 0.685);
+}
+
+.left-content {
+    width: 40%;
+    height: auto;
+    margin: auto 20% auto 30px;
+}
+
+.right-content {
+    width: 40%;
+    height:auto;
+    margin-right: 30px;
+}
+
+.list-subtitle {
+    color: rgb(37, 166, 206);
+    display:flex;
+    margin-bottom: 10px;
+}
+
+.header > .right-content, .footer > .right-content {
+    text-align: right;
+}
+
+.header > .right-content > ul > li {
+    margin-bottom: 10px;
+    list-style: none;
+    color: rgba(0, 0, 0, 0.616);
+}
+
+.left-content > h1 {
+    margin-bottom: 10px;
+}
+
+.left-content > h4 {
+    margin-top: 10px;
+}
+
+.left-content > p, .right-content > p {
+    color: rgba(0, 0, 0, 0.616);
+    font-weight: bold;
+}
+
+.sub-left, .sub-right {
+    width: 50%;
+}
+
+.sub-right {
+    text-align: right;
+}
+
+.link > li::marker {
+    color: rgb(122, 121, 121);
+}
+
+.link > li:after {
+  background-color: rgb(168, 168, 168);
+  width: 2px;
+  content: '';
+  position: absolute;
+  top: 15px;
+  bottom: -30px;
+  left: -12px;
+}
+
+.link > li:last-child::after {
+    height: 0px;
+}
+
+.list-title {
+    margin-bottom: 5px;
+}
+
+.list-title > span {
+    position: absolute;
+    left: -100px;
+    font-size: 12px;
+    list-style: none;
+    color: rgb(107, 107, 107);
+}
+
+.list-title > span > ul >li {
+    list-style: none;
+    margin-bottom: 10px;
+}
+
+.list-title > span > ul > li:after {
+  background-color: rgba(168, 168, 168, 0.705);
+  width: 2px;
+  content: '';
+  position: absolute;
+  top: 15px;
+  bottom: -10px;
+  left: 10px;
+}
+
+.list-title > span > ul > li:last-child::after {
+    height: 0px;
+}
